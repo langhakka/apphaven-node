@@ -1,1 +1,1 @@
-services: {web: {dockerfile: Dockerfile, ports: [{port: 3000, auth: public}]}}
+services: {web: {dockerfile: Dockerfile, ports: [3000]}}
