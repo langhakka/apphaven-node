@@ -1,1 +1,1 @@
-services: {web: {type: container, build: {dockerfile: Dockerfile}, ports: [3000]}}
+services: {web: {type: container, build: {dockerfile: Dockerfile}, ports: [3000], resources: {cpu: 0.25, memory: 0.5}}}
